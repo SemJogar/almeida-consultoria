@@ -1,0 +1,6 @@
+Almeida Consultoria — código reorganizado.
+
+Mantenha index.html, styles.css, script.js e as três imagens na mesma pasta.
+Abra index.html no navegador.
+
+O CSS foi consolidado para remover versões antigas e regras duplicadas. O HTML e o JavaScript mantêm o conteúdo e os comportamentos da versão recebida.
